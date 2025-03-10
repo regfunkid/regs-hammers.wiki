@@ -22,7 +22,7 @@
 ### Data
 |Icon|Name|Item ID|
 |:-:|:-:|:-:|
-|![wooden hammer](https://github.com/user-attachments/assets/e2b59274-8276-4249-8f9c-f420306814de)|Wooden Hammer|`vanillahammers:wooden_hammer`|
+|![wooden hammer](https://github.com/user-attachments/assets/321b5167-7721-49a0-82e5-847d1f8268ef)|Wooden Hammer|`vanillahammers:wooden_hammer`|
 
 ### History
 |Version|Changes|
