@@ -16,7 +16,7 @@
 |5x Wooden Planks, 2x Stick|<img alt="wooden hammer recipe" src="https://github.com/user-attachments/assets/cd183782-b39d-4544-abeb-bce5b27fc1f4" />|
 
 ### Usage
-**Wooden Hammers** will deal 8 attack damage (4 hearts) when used on a mob or player.
+**Wooden Hammers** will deal 8 attack damage (4 hearts) when used on a mob or player. It will also disable shields when used on them.
 <br>Like all other hammers, it can be used to break down [[certain blocks|Hammerable Blocks]] into their previous (or smaller) components.
 
 ### Data
